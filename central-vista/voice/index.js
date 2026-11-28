@@ -1,0 +1,2 @@
+// recorded narration: made by tools/voice_build.py; loaded by js/speech.js
+window.CV_VOICE={"mime": "audio/webm; codecs=opus", "made": "2026-11-26 14:11", "packs": {"en": ["voice/en-1.js", "voice/en-2.js", "voice/en-3.js", "voice/en-4.js", "voice/en-5.js", "voice/en-6.js", "voice/en-7.js"], "hi": ["voice/hi-1.js", "voice/hi-2.js", "voice/hi-3.js", "voice/hi-4.js", "voice/hi-5.js", "voice/hi-6.js", "voice/hi-7.js"]}};

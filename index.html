@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Brainnovate 2026 · Projects</title>
+<meta name="description" content="Brainnovate 2026 – Science & Learning Expo, Brainwaves International School, Hapur. Open the 3D projects on your phone.">
+<meta name="theme-color" content="#0b1424">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%AA%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#0b1424; --bg2:#13213a; --card:#16263f; --line:rgba(255,255,255,.10);
+    --text:#eef3fa; --muted:#a9b6c9; --gold:#e8b74a; --gold-ink:#1d1406;
+    --blue:#1e7fd0; --orange:#f47b20; --green:#2f9a3c;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{
+    min-height:100vh; background:var(--bg); color:var(--text);
+    background-image:radial-gradient(1200px 600px at 50% -200px,#1d3560 0%,transparent 70%);
+    font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:720px;margin:0 auto;padding:28px 16px 40px}
+  header{text-align:center;margin-bottom:22px}
+  .school{letter-spacing:.18em;text-transform:uppercase;font-size:.72rem;color:var(--gold)}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(2rem,8vw,2.8rem);margin:.35rem 0 .2rem;line-height:1.1}
+  .sub{color:var(--muted);font-size:.95rem;margin:0}
+  .rule{width:64px;height:2px;background:var(--gold);margin:14px auto 0;border-radius:2px}
+
+  .tip{display:flex;gap:10px;align-items:flex-start;background:var(--bg2);border:1px solid var(--line);
+    border-radius:14px;padding:12px 14px;margin:0 0 18px;font-size:.9rem;color:var(--muted)}
+  .tip b{color:var(--text)}
+  .tip .i{font-size:1.25rem;line-height:1.2}
+
+  .cards{display:grid;gap:14px}
+  a.card{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);
+    border-left:5px solid var(--c);border-radius:16px;padding:16px 16px 14px;transition:transform .15s,border-color .15s}
+  a.card:hover,a.card:focus-visible{transform:translateY(-2px);border-color:var(--c);outline:none}
+  .top{display:flex;gap:12px;align-items:center}
+  .ico{flex:0 0 52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:1.7rem;
+    background:color-mix(in srgb,var(--c) 22%,transparent)}
+  .num{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--c);font-weight:700}
+  h2{margin:.05rem 0 0;font-size:1.2rem;line-height:1.25}
+  .card p{margin:.6rem 0 .7rem;color:var(--muted);font-size:.93rem}
+  .meta{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+  .chip{font-size:.75rem;padding:3px 9px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--muted)}
+  .open{display:flex;justify-content:center;align-items:center;gap:8px;width:100%;padding:12px;border-radius:12px;
+    background:var(--gold);color:var(--gold-ink);font-weight:700;font-size:1rem}
+
+  footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:26px;line-height:1.6}
+  footer b{color:var(--text);font-weight:600}
+  @media (prefers-reduced-motion:reduce){a.card{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="school">Brainwaves International School · Hapur</div>
+    <h1>Brainnovate 2026</h1>
+    <p class="sub">Science &amp; Learning Expo · Saturday, 28 November 2026</p>
+    <div class="rule"></div>
+  </header>
+
+  <div class="tip"><span class="i">🎧</span>
+    <span><b>Use earphones</b> for the narrated tours, and turn your volume up. On iPhone, switch off silent mode. Tap once inside a project to start the voice.</span>
+  </div>
+
+  <main class="cards">
+    <a class="card" href="brainnovate/" style="--c:var(--gold)">
+      <div class="top"><div class="ico">🗺️</div>
+        <div><div class="num">Project 1</div><h2>Brainnovate 2026 Expo Map</h2></div></div>
+      <p>Explore the school in 3D: the campus, all three floors and every project room, with the visitor route through the expo.</p>
+      <div class="meta"><span class="chip">3D map</span><span class="chip">3 floors</span><span class="chip">≈ 1 MB</span></div>
+      <span class="open">Open the Expo Map ›</span>
+    </a>
+
+    <a class="card" href="central-vista/" style="--c:var(--orange)">
+      <div class="top"><div class="ico">🏛️</div>
+        <div><div class="num">Project 2</div><h2>Central Vista &amp; Parliament</h2></div></div>
+      <p>A 3D virtual tour of the new Parliament building and the Central Vista in New Delhi, with a narrated presentation.</p>
+      <div class="meta"><span class="chip">3D tour</span><span class="chip">🔊 English · हिंदी</span><span class="chip">Voice ≈ 45 MB</span></div>
+      <span class="open">Open Central Vista ›</span>
+    </a>
+
+    <a class="card" href="nalanda/" style="--c:var(--green)">
+      <div class="top"><div class="ico">🛕</div>
+        <div><div class="num">Project 3</div><h2>Nalanda Mahavihara · Complete Campus</h2></div></div>
+      <p>Walk through the ancient university of Nalanda rebuilt in 3D: temples, monasteries and its story from c. 427 CE to today.</p>
+      <div class="meta"><span class="chip">3D tour</span><span class="chip">🔊 English · हिंदी</span><span class="chip">Voice ≈ 22 MB</span></div>
+      <span class="open">Open Nalanda ›</span>
+    </a>
+  </main>
+
+  <footer>
+    Works best in <b>Chrome</b> or <b>Safari</b>. The narrated tours download their voice in the background,
+    so Wi-Fi is best.<br>© 2026 Brainwaves International School, Hapur
+  </footer>
+</div>
+</body>
+</html>
